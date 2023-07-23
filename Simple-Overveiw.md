@@ -1,4 +1,3 @@
-Sure! Let's create documentation for each of the files in the Spectrax library.
 
 1. **_eventloop.py**
 
